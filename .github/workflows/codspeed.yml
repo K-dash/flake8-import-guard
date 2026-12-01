@@ -33,7 +33,7 @@ jobs:
         run: uv sync --frozen
 
       - name: Run benchmarks
-        uses: CodSpeedHQ/action@f22792bfac16f3e14eb9fbea76f4a48e9cc22b93 # v4.19.1
+        uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5.8.1
         with:
           token: ${{ secrets.CODSPEED_TOKEN }}
           run: uv run pytest tests/test_benchmark.py --codspeed
